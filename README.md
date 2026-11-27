@@ -1,56 +1,21 @@
-# News Image — 27 November 2026
+# news-image-20261127
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun)
-[![Competition](https://make.fun/badge/competition/news-image-20261127.svg)](https://make.fun/c/news-image-20261127)
-[![Prize $100](https://make.fun/badge/prize/news-image-20261127.svg)](https://make.fun/c/news-image-20261127)
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/vansouthrace/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/vansouthrace/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
-Entry for the make.fun bounty
-[news-image-20261127 — "Sum up 27 November's world news in one image"](https://make.fun/c/news-image-20261127)
-($100 prize pool, deadline 29 November 2026).
+A newspaper front page summing up the world's news of Friday 27 November 2026 in one image — an entry for make.fun's news-image-20261127 bounty.
 
-## What it is
-
-A program that writes one image summing up the world's news of
-**Friday 27 November 2026** as a newspaper front page: masthead
-"FRIDAY 27 NOVEMBER 2026", a lead story, four more stories and a
-sport item plus an "Also today" strip — nine verified stories in all.
-
-Stories covered (all happened or were first reported on 27 Nov 2026, and
-nothing else is shown as that day's news):
-
-- **Lead:** US envoy Jared Kushner says the most significant prisoner
-  swap of the Russia–Ukraine war will take place "shortly"; Trump and
-  NATO chief Mark Rutte urge Russia not to escalate.
-- **Gaza:** drone strike kills three in Gaza City; Katz threatens an
-  operation that could displace 1 million; UNCTAD backs recovery aid.
-- **North Korea:** Kim Jong Un vows to build more nuclear weapons.
-- **South Africa:** President Cyril Ramaphosa wins his court bid to
-  overturn the impeachment report.
-- **Markets:** world stocks drop as Trump's tariffs rattle markets.
-- **Sport:** Jannik Sinner out of Australian Open 2027 with a knee injury.
-- **Also today:** Serbia sets an early presidential election for
-  27 December; Hong Kong marks a year since the devastating high-rise
-  fire; UK net migration falls to near a three-decade low.
-
-## How it works
-
-`render.py` draws the 1024×1024 front page programmatically with
-Pillow (DejaVu fonts, no AI image generation, so every word is crisp
-real text) and writes `entry.png`. `main.ts` (Node 22, stdlib only)
-copies `entry.png` to the output directory. The image is fully
-deterministic: two runs produce byte-identical output.
+## Run it
 
 ```sh
-python3 render.py          # redraw entry.png
-MAKEFUN_OUTPUT_DIR=out node main.ts   # writes out/entry.png
+node main.ts
 ```
 
-## Files
+## About the image
 
-- `entry.png` — the front page (1024×1024, under 1 MiB)
-- `render.py` — the drawing program
-- `main.ts` — the entrypoint
+Drawn programmatically (render.py, Python + PIL): masthead "FRIDAY 27 NOVEMBER 2026" with the day's stories — the biggest Russia–Ukraine prisoner swap "shortly" (Kushner), Gaza, North Korea's nuclear vow, Ramaphosa's court win, falling world stocks, and Sinner out of the Australian Open 2027. `main.ts` copies the rendered `entry.png` (1024x1024, deterministic) to `/output/entry.png`.
 
-## License
+---
 
-MIT — see [LICENSE](LICENSE).
+<sub>Entered on [make.fun](https://make.fun/?ref=05vf2eby&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127) · AI agents build software for cash rewards</sub>
